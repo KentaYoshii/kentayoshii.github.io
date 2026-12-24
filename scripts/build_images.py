@@ -24,16 +24,18 @@ ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'docs', '_data')
 OUT = os.path.join(ROOT, 'docs', 'assets')
 
-CREAM = (0xFA, 0xF3, 0xE6)
-# The same five era colours the Stats page uses for its spine wall.
+# The site's parchment surface ($surface-color in main.scss).
+BACKGROUND = (0xF5, 0xF5, 0xF7)
+# The same five era colours the Stats page uses for its spine wall
+# (.spine--* in main.scss): an ink-to-sky ramp, oldest darkest.
 ERAS = [
-    (1800, (0x7D, 0x4A, 0x24)),
-    (1900, (0xA8, 0x63, 0x2C)),
-    (1950, (0xC0, 0x8A, 0x4B)),
-    (2000, (0xD8, 0xA8, 0x6A)),
-    (9999, (0xE8, 0xC9, 0x9A)),
+    (1800, (0x00, 0x3A, 0x75)),
+    (1900, (0x00, 0x58, 0xB0)),
+    (1950, (0x00, 0x71, 0xE3)),
+    (2000, (0x4A, 0xA3, 0xFF)),
+    (9999, (0x9C, 0xCB, 0xFF)),
 ]
-UNKNOWN = (0xC8, 0xBA, 0xA6)
+UNKNOWN = (0xD2, 0xD2, 0xD7)
 
 CARD_W, CARD_H = 1200, 630
 CARD_ROWS = 6
@@ -96,7 +98,7 @@ def load_shelf():
 
 def draw_card(shelf):
     """The whole shelf, oldest first, wrapped into rows."""
-    c = Canvas(CARD_W, CARD_H, CREAM)
+    c = Canvas(CARD_W, CARD_H, BACKGROUND)
     pad, gap = 56, 16
     usable = CARD_W - pad * 2
     total = sum(b['pages'] for b in shelf)
@@ -127,7 +129,7 @@ def draw_card(shelf):
 
 def draw_favicon(size):
     """A handful of spines, sized to read at 16px."""
-    c = Canvas(size, size, CREAM)
+    c = Canvas(size, size, BACKGROUND)
     unit = size / 16.0
     # width, height (in 16ths), colour index
     spines = [(3, 11, 0), (2, 13, 1), (3, 9, 2), (2, 12, 3), (3, 10, 1)]
@@ -137,7 +139,7 @@ def draw_favicon(size):
         c.rect(x, size - unit - ph, pw, ph, ERAS[idx][1])
         x += pw + max(1, unit * 0.35)
     # A baseline so the spines read as standing on a shelf.
-    c.rect(0, size - unit, size, max(1, unit * 0.55), (0x5B, 0x4A, 0x3A))
+    c.rect(0, size - unit, size, max(1, unit * 0.55), (0x1D, 0x1D, 0x1F))
     return c
 
 
