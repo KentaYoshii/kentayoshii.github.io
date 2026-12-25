@@ -925,7 +925,7 @@
   "month": "December",
   "date": "2026-12",
   "letter": "D",
-  "cover": null
+  "cover": "https://image.tmdb.org/t/p/w200/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
  },
  {
   "title": "Dune: Part Two",
@@ -933,7 +933,7 @@
   "month": "December",
   "date": "2026-12",
   "letter": "D",
-  "cover": null
+  "cover": "https://image.tmdb.org/t/p/w200/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
  },
  {
   "title": "Dunkirk",
@@ -1565,7 +1565,7 @@
   "month": "December",
   "date": "2026-12",
   "letter": "H",
-  "cover": null
+  "cover": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
  },
  {
   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
@@ -3429,7 +3429,7 @@
   "month": "December",
   "date": "2026-12",
   "letter": "W",
-  "cover": null
+  "cover": "https://image.tmdb.org/t/p/w200/3aRHhvvngFPJFy5uAjo7GVr3PhL.jpg"
  },
  {
   "title": "Where the Crawdads Sing",
