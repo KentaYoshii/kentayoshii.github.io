@@ -569,3 +569,10 @@ month recorded.
 
 ### November
 - Godzilla Minus Zero
+
+### December
+- War Horse
+- Dune: Part One
+- Dune: Part Two
+- Dune: Part Three
+- The Hunger Games: Sunrise on the Reaping

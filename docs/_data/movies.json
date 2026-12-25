@@ -912,6 +912,30 @@
   "cover": "https://image.tmdb.org/t/p/w200/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
  },
  {
+  "title": "Dune: Part One",
+  "year": "2026",
+  "month": "December",
+  "date": "2026-12",
+  "letter": "D",
+  "cover": "https://image.tmdb.org/t/p/w200/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
+ },
+ {
+  "title": "Dune: Part Three",
+  "year": "2026",
+  "month": "December",
+  "date": "2026-12",
+  "letter": "D",
+  "cover": null
+ },
+ {
+  "title": "Dune: Part Two",
+  "year": "2026",
+  "month": "December",
+  "date": "2026-12",
+  "letter": "D",
+  "cover": null
+ },
+ {
   "title": "Dunkirk",
   "year": "2017",
   "month": null,
@@ -1534,6 +1558,14 @@
   "date": "2023-00",
   "letter": "H",
   "cover": "https://image.tmdb.org/t/p/w200/lImKHDfExAulp16grYm8zD5eONE.jpg"
+ },
+ {
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "year": "2026",
+  "month": "December",
+  "date": "2026-12",
+  "letter": "H",
+  "cover": null
  },
  {
   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
@@ -3390,6 +3422,14 @@
   "date": "2025-03",
   "letter": "W",
   "cover": "https://image.tmdb.org/t/p/w200/3vYhLLxrTtZLysXtIWktmd57Snv.jpg"
+ },
+ {
+  "title": "War Horse",
+  "year": "2026",
+  "month": "December",
+  "date": "2026-12",
+  "letter": "W",
+  "cover": null
  },
  {
   "title": "Where the Crawdads Sing",

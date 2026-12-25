@@ -215,13 +215,13 @@
   ]
  },
  "movies": {
-  "total": 440,
-  "films": 437,
+  "total": 445,
+  "films": 442,
   "shows": 3,
   "by_year": [
    {
     "year": "2026",
-    "count": 66
+    "count": 71
    },
    {
     "year": "2025",
@@ -1585,13 +1585,13 @@
      },
      {
       "month": "Dec",
-      "count": null
+      "count": 5
      }
     ]
    }
   ],
   "heatmap_max": 21,
-  "months_logged": 33,
+  "months_logged": 34,
   "month_median": 6,
   "busiest_month": {
    "label": "December 2025",
